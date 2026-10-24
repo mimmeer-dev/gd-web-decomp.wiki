@@ -1,0 +1,2 @@
+1. When you press 'H' - it opens a debug overlay showing the FPS in red in the top-right corner.
+<img width="750" height="395" alt="image" src="https://github.com/user-attachments/assets/fadf20db-3e73-464b-a37c-37ad50d4efb5" />
